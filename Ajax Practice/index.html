@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajax Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Fetch Posts from Json PlaceHolder</h1>
+        </header>
+        <div class="fetchPost">
+            <button type="button" id="fetch">Fetch Posts</button>
+            <button id="clear" class="clearButton">Clear</button>
+            <div class="loading" id="loading">Loading...</div>
+        </div>
+        <div class="post-container" id="postContainer"></div>
+    </div>
+    <div id="updateModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="close">&times;</span>
+            <h2>Update User</h2>
+            <form id="updatePostForm">
+                <input type="hidden" id="id">
+                <input type="hidden" id="userId">
+                <div class="form-group">
+                    <label for="title">Title:</label>
+                    <input type="text" id="title" required>
+                </div>
+                <div class="form-group">
+                    <label for="body">Body:</label>
+                    <input type="text" id="body" required>
+                </div>
+                <button type="submit" id="savePostBtn">Save Changes</button>
+            </form>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
